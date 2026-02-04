@@ -65,3 +65,4 @@ pipeline_register #(.DATA_WIDTH(64)) my_pipe (
     .out_ready(downstream_ready),
     .out_data(downstream_data)
 );
+```
